@@ -55,8 +55,8 @@ We want this collection to become a shared research map: traceable enough for ca
 
 | Track | Window | Standard |
 | --- | --- | --- |
-| Leading conferences & journals | 2021-11-23 – 2026-11-23 | Relevant publication with an official record |
-| Important recent arXiv research | 2025-11-23 – 2026-11-23 | Clear influence or significance with supporting evidence |
+| Leading conferences & journals | 2021-11-30 – 2026-11-30 | Relevant publication with an official record |
+| Important recent arXiv research | 2025-11-30 – 2026-11-30 | Clear influence or significance with supporting evidence |
 | Tools & environments | Current research use | Official purpose, interfaces, and setup information |
 
 Priority venues include NeurIPS, ICLR, ICML, CVPR, ICCV, ECCV, AAAI, IJCAI, CoRL, RSS, ICRA, IROS, Nature, Science, T-RO, IJRR, TPAMI, JMLR, and TMLR. Read the [full collection policy](docs/collection-policy.md) and [metadata notes](docs/metadata.md).

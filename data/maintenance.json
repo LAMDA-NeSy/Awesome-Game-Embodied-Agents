@@ -1,9 +1,9 @@
 {
   "metricsRefresh": {
-    "checkedAt": "2026-11-23T08:58:22.799Z",
+    "checkedAt": "2026-11-30T09:49:26.854Z",
     "total": 134,
-    "refreshed": 127,
-    "preserved": 7,
+    "refreshed": 130,
+    "preserved": 4,
     "failures": [
       {
         "source": "OpenAlex",
@@ -17,11 +17,6 @@
       },
       {
         "source": "OpenAlex",
-        "sourceUrl": "https://openalex.org/W7155019052",
-        "reason": "HTTP 429"
-      },
-      {
-        "source": "OpenAlex",
         "sourceUrl": "https://openalex.org/W4417215404",
         "reason": "Indexed title changed; review required"
       },
@@ -29,21 +24,11 @@
         "source": "OpenAlex",
         "sourceUrl": "https://openalex.org/W4390635563",
         "reason": "Indexed title changed; review required"
-      },
-      {
-        "source": "OpenAlex",
-        "sourceUrl": "https://openalex.org/W4388512477",
-        "reason": "HTTP 429"
-      },
-      {
-        "source": "OpenAlex",
-        "sourceUrl": "https://openalex.org/W4383097638",
-        "reason": "HTTP 429"
       }
     ]
   },
   "linkCheck": {
-    "checkedAt": "2026-11-23T08:59:14.008Z",
+    "checkedAt": "2026-11-30T09:50:19.118Z",
     "total": 350,
     "summary": {
       "ok": 336,
@@ -2884,27 +2869,22 @@
     ]
   },
   "paperDiscovery": {
-    "checkedAt": "2026-11-23T08:58:31.430Z",
+    "checkedAt": "2026-11-30T09:49:32.859Z",
     "provider": "arXiv with optional OpenAlex enrichment",
     "rollingPeerReviewedWindow": {
-      "from": "2021-11-23",
-      "to": "2026-11-23"
+      "from": "2021-11-30",
+      "to": "2026-11-30"
     },
     "rollingRecentPreprintWindow": {
-      "from": "2025-11-23",
-      "to": "2026-11-23"
+      "from": "2025-11-30",
+      "to": "2026-11-30"
     },
     "queries": 10,
     "selectionMode": "direct",
     "scanned": 200,
-    "duplicates": 11,
-    "added": 4,
-    "addedIds": [
-      "auto-arxiv-2611-24940",
-      "auto-arxiv-2608-00337",
-      "auto-arxiv-2607-02642",
-      "auto-arxiv-2606-13672"
-    ],
+    "duplicates": 15,
+    "added": 0,
+    "addedIds": [],
     "failures": [
       "OpenAlex enrichment skipped: OPENALEX_API_KEY is not configured."
     ],
