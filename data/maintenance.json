@@ -1,6 +1,6 @@
 {
   "metricsRefresh": {
-    "checkedAt": "2026-11-30T09:49:26.854Z",
+    "checkedAt": "2026-12-07T09:47:17.822Z",
     "total": 134,
     "refreshed": 130,
     "preserved": 4,
@@ -28,11 +28,11 @@
     ]
   },
   "linkCheck": {
-    "checkedAt": "2026-11-30T09:50:19.118Z",
+    "checkedAt": "2026-12-07T09:48:05.748Z",
     "total": 350,
     "summary": {
-      "ok": 336,
-      "broken": 0,
+      "ok": 335,
+      "broken": 1,
       "restricted": 14,
       "unreachable": 0
     },
@@ -605,8 +605,8 @@
         "resourceIds": [
           "demo-crafter-human"
         ],
-        "status": "ok",
-        "httpStatus": 200
+        "status": "broken",
+        "httpStatus": 404
       },
       {
         "url": "https://danijar.com/project/crafter/",
@@ -2869,20 +2869,20 @@
     ]
   },
   "paperDiscovery": {
-    "checkedAt": "2026-11-30T09:49:32.859Z",
+    "checkedAt": "2026-12-07T09:47:23.799Z",
     "provider": "arXiv with optional OpenAlex enrichment",
     "rollingPeerReviewedWindow": {
-      "from": "2021-11-30",
-      "to": "2026-11-30"
+      "from": "2021-12-07",
+      "to": "2026-12-07"
     },
     "rollingRecentPreprintWindow": {
-      "from": "2025-11-30",
-      "to": "2026-11-30"
+      "from": "2025-12-07",
+      "to": "2026-12-07"
     },
     "queries": 10,
     "selectionMode": "direct",
     "scanned": 200,
-    "duplicates": 15,
+    "duplicates": 13,
     "added": 0,
     "addedIds": [],
     "failures": [
